@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duncan Mindo</title>
+<meta name="claude:search" content="A one-page family website about Duncan Mindo, a Kenyan advocate, churchman and writer. It has a short timeline of his life, an interactive family tree where you tap anyone to see their parents, brothers and sisters and children, search for a name or see every generation at once, a few quotes from his books and a section on where to buy them. Deep green and white bands with serif headings and a dark mode switch, like an author's home page with a genealogy explorer.">
+<meta name="description" content="Duncan Mindo, advocate, churchman, farmer and writer from Othaya, Kenya, born 1939. His life in seven dates, his family tree, a few lines from his books, and where to buy them.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Duncan Mindo">
+<meta property="og:description" content="Advocate, churchman, farmer and writer from Othaya, Kenya. His family tree, a few lines from his books, and where to buy them.">
+<!-- Once the site has its web address, put the full address of the picture here, e.g. https://example.com/images/share.jpg -->
+<meta property="og:image" content="images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1411" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<script>try{const t=localStorage.getItem("guka-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header>
+<nav class="wrap" aria-label="Main">
+<a href="#top" class="name serif">Duncan Mindo</a>
+<div>
+<a href="#life">His life</a>
+<a href="#family">The family</a>
+<a href="#words">In his words</a>
+<a href="#books">His books</a>
+<button type="button" class="mode" id="mode" role="switch" aria-checked="false"><span aria-hidden="true"></span>Dark mode</button>
+</div>
+</nav>
+</header>
+
+<main>
+<section id="top" class="wrap hero">
+<div class="hero-text">
+<p class="eyebrow">Othaya, Kenya · born 1939</p>
+<h1>Duncan Mindo</h1>
+<p class="tagline">Advocate, churchman, farmer and writer. To his grandchildren, Guka.</p>
+<p class="lead">A herd boy from Gathanji village who went on to Alliance High School and the University of Dar es Salaam, and in 1971 opened his own law practice in Nakuru: in his words, “the first black African to open such an office outside Nairobi without going through someone else.” He has told his story himself, in his books.</p>
+<div class="btns">
+<a class="btn" href="#books">His books</a>
+<a class="btn ghost" href="#family">The family tree</a>
+</div>
+</div>
+<img class="portrait" src="images/guka-portrait.jpg" alt="Duncan Mindo standing in a dark double-breasted suit and blue tie">
+</section>
+
+<section class="pull band">
+<figure class="wrap">
+<blockquote>“I am either in or I am out; I am either with you or against you. I never sit on the fence.”</blockquote>
+<figcaption>From <i>Without Fear or Favour</i></figcaption>
+</figure>
+</section>
+
+<section id="life" class="wrap band">
+<div class="head">
+<p class="eyebrow">His life</p>
+<h2>From herd boy to advocate</h2>
+<p class="lead">Seven dates from a long life. The whole story is in his books.</p>
+</div>
+<ol class="dates">
+<li><span class="y">1939</span><b>Born in Gathanji</b><span>In Chinga, Othaya, to Gathuo and Wangari.</span></li>
+<li><span class="y">1958</span><b>Alliance High School</b><span>School number 1585. Motto: “Strong to Serve.”</span></li>
+<li><span class="y">1964</span><b>Law in Dar es Salaam</b><span>In the first class on the new Ubungo campus.</span></li>
+<li><span class="y">1969</span><b>State Counsel</b><span>The first black African Provincial State Counsel for the Rift Valley.</span></li>
+<li><span class="y">1971</span><b>His own practice</b><span>In Nakuru, with a borrowed typewriter and a bench on the verandah.</span></li>
+<li><span class="y">1982</span><b>Home to Othaya</b><span>Farmer and church elder; later Mindo &amp; Co. Advocates.</span></li>
+<li><span class="y">2010</span><b>His first book</b><span><i>Without Fear or Favour</i>, the story of his life.</span></li>
+</ol>
+</section>
+
+<section id="family" class="band">
+<div class="wrap">
+<div class="fam-top">
+<div>
+<p class="eyebrow">The family</p>
+<h2>The family tree</h2>
+<p>He was the third son of his mother, Wangari, and in his words “the only Mindo so far”. His children took Mindo as their surname: “Very soon there will be Mindos all over the place.”</p>
+</div>
+<figure>
+<blockquote>“I stopped playing chess with them when I discovered that their main interest was to defeat me repeatedly. I turned into a spectator, or an umpire. I now watch them playing with their children.”</blockquote>
+<figcaption>From <i>Without Fear or Favour</i></figcaption>
+</figure>
+</div>
+
+<div class="bar">
+<p>Tap anyone to see their parents, brothers and sisters, and children. Six generations, from his great-grandfather Mukuha to his grandchildren.</p>
+<div class="tools">
+<div class="seg" role="group" aria-label="Tree view">
+<button type="button" id="vExplore" aria-pressed="true">Explore</button>
+<button type="button" id="vAll" aria-pressed="false">Everyone</button>
+</div>
+<div class="find">
+<label for="q" class="sr">Find a name</label>
+<input id="q" type="search" placeholder="Find a name" autocomplete="off">
+<div class="hits" id="hits" aria-label="Matching names"></div>
+</div>
+</div>
+</div>
+<div class="stage" id="stage">
+<div class="map" id="map"><noscript><p>Turn on JavaScript to explore the family tree.</p></noscript></div>
+<aside class="panel" id="panel" aria-live="polite"></aside>
+</div>
+<p class="note">Grandchildren are shown by their Kikuyu names. Some branches are still to be filled in.</p>
+</div>
+</section>
+
+<section id="words" class="wrap band">
+<div class="head">
+<p class="eyebrow">In his words</p>
+<h2>A few lines from his books</h2>
+</div>
+<div class="quotes">
+<figure>
+<blockquote>“I kept my oath of office. If I have suffered in the process, I regard such sufferings as a badge of honour; scars received during a just war.”</blockquote>
+<figcaption><i>Without Fear or Favour</i></figcaption>
+</figure>
+<figure>
+<blockquote>“I showed no fear or favour and relied on God in all situations and under all circumstances. I dared to stand alone if the circumstances demanded it.”</blockquote>
+<figcaption><i>Dare to Stand Alone</i></figcaption>
+</figure>
+<figure>
+<blockquote>“Our children are a gift from God. What we do for those children is our gift to God.”</blockquote>
+<figcaption><i>Without Fear or Favour</i></figcaption>
+</figure>
+</div>
+</section>
+
+<section id="books" class="band">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">His books</p>
+<h2>Read the whole story</h2>
+<p class="lead">This site keeps to a few dates and a few lines. The full story, in his own words, is in his books.</p>
+</div>
+<div class="books">
+<article class="book">
+<div class="cover made" role="img" aria-label="Stand-in cover for Without Fear or Favour"><span>DUNCAN MINDO</span><b>Without Fear or Favour</b><span>2nd edition</span></div>
+<div>
+<h3>Without Fear or Favour</h3>
+<p class="meta">His autobiography · 2nd edition, Neno, 2019</p>
+<p>His life from his great-grandfather Mukuha to the year 2000: Alliance, the law, Nakuru, and the cost of standing firm.</p>
+<p class="price">[PRICE]</p><!-- FILL IN: the price -->
+<a class="btn" href="#buy">Where to buy</a>
+</div>
+</article>
+<article class="book">
+<img class="cover" src="images/dare-cover.jpg" alt="Cover of Dare to Stand Alone, showing Duncan Mindo in a dark suit">
+<div>
+<h3>Dare to Stand Alone</h3>
+<p class="meta">His church years · Neno, [YEAR]</p><!-- FILL IN: the year it came out -->
+<p>His years in the church from 1983 to 2000, and the faith behind the title: “dare to be a Daniel, dare to stand alone.”</p>
+<p class="price">[PRICE]</p><!-- FILL IN: the price -->
+<a class="btn" href="#buy">Where to buy</a>
+</div>
+</article>
+</div>
+<!-- FILL IN: where to buy, or how to order a copy from the family -->
+<p class="buy" id="buy">Copies are available from [BOOKSHOP, OR HOW TO ORDER FROM THE FAMILY].</p>
+</div>
+</section>
+</main>
+
+<footer class="band">
+<div class="wrap">
+<figure>
+<blockquote>“If I had to re-live my whole life again I would not wish to live it differently.”</blockquote>
+<figcaption>From <i>Without Fear or Favour</i></figcaption>
+</figure>
+<div class="foot">
+<span class="serif">Duncan Mindo · Othaya, Kenya</span>
+<span>Put together by his family</span>
+</div>
+</div>
+</footer>
+
+<script src="js/family.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
